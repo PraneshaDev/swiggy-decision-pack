@@ -8,6 +8,8 @@ Run every command from the repository root.
 
 1. `python3 generate_data.py` (writes `data/restaurants_raw.csv`)
 2. `python3 code/part_a.py` (writes `outputs/fingerprint.txt` and `outputs/part_a_results.txt`)
+3. `python3 code/part_b.py` (writes `outputs/part_b_results.txt` and the three Part B tables)
+4. `python3 code/part_c.py` (writes `outputs/part_c_results.txt` and `outputs/part_c_scores.csv`)
 
 Install the packages with `pip install -r requirements.txt`.
 
@@ -31,4 +33,4 @@ sum of price_for_two = 800700
 
 ## AI help
 
-I used an AI assistant (Claude) to help draft and debug `code/part_a.py`. I ran the code myself, checked its output against the brief, and I can explain every line.
+I used an AI assistant (Claude) to help draft and debug the code in code/part_a.py, code/part_b.py and code/part_c.py. I ran the code myself and checked the outputs against the brief, and I can explain every line.
