@@ -2,7 +2,7 @@
 
 ## (a) Top cuisine by total orders and by mean orders
 
-North Indian cuisine is first by total orders with 97609 orders, but Biryani is first by mean orders per restaurant with 590.3534. There is difference because North Indian has 192 restaurants while Biryani has only 116, so North Indian cuisine wins on total through the number of restaurants, while each Biryani restaurant gets more orders on average.
+North Indian cuisine is first by total orders with 97609 orders, but Biryani is first by mean orders per restaurant with 590.3534. There is a difference because North Indian has 192 restaurants while Biryani has only 116, so North Indian cuisine wins on total through the number of restaurants, while each Biryani restaurant gets more orders on average.
 
 ## (b) Price tier and cuisine-and-price cell
 
@@ -14,7 +14,8 @@ H0: Premium restaurants receive at least as many orders on an average as Mid-tie
 
 ## (d) Test 2: Pizza vs Mughlai
 
-The p-value is 0.4979, above 0.05, so I fail to reject H0 (that Pizza gets at least as many orders as Mughlai). The means are 332.1134 for Pizza and 332.2267 for Mughlai, a gap of only 0.1133 orders. Failing to reject H0 is not proof that Pizza does at least as well as Mughlai, nor that the two cuisines are equal: it only means that this data does not show that Pizza gets fewer orders, and the test is one-tailed, so it never tested equality. A Type II error here would mean missing a real difference, for example treating the two cuisines as equal when Mughlai really gets more orders, and so splitting investment between them wrongly.
+The p-value is 0.4979, above 0.05, so I fail to reject H0 (that Pizza gets at least as many orders as Mughlai). The means are 332.1134 for Pizza and 332.2267 for Mughlai, a gap of only 0.1133 orders 
+(332.2267-332.1134). Failing to reject H0 is not proof that Pizza does at least as well as Mughlai, nor that the two cuisines are equal: it only means that this data does not show that Pizza gets fewer orders, and the test is one-tailed, so it never tested equality. A Type II error here would mean missing a real difference, for example treating the two cuisines as equal when Mughlai really gets more orders, and so splitting investment between them wrongly.
 
 ## (e) Lurking variable
 
